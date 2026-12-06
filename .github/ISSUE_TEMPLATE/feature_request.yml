@@ -9,7 +9,7 @@ body:
         explicitly accept public contributions.
 
         This is **not** a channel for:
-        - private Gideon product requests
+        - private Mithrya product requests
         - customer information or tenant data
         - internal architecture or infrastructure details
         - consultant access requests or engagement inquiries
@@ -28,7 +28,7 @@ body:
     id: proposal
     attributes:
       label: Proposed solution
-      description: APIs, config, UX—be as specific as possible
+      description: Be as specific as possible about APIs, config, and UX.
   - type: textarea
     id: alternatives
     attributes:
@@ -40,7 +40,7 @@ body:
       description: |
         Disclose any proposed new dependencies, copied code, third-party
         integrations, or licensing implications.
-      placeholder: None—no new dependencies or third-party material.
+      placeholder: None. No new dependencies or third-party material.
   - type: checkboxes
     id: scope
     attributes:
