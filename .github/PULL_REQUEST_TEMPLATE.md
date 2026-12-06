@@ -1,5 +1,5 @@
 This template applies only to public open-source repositories that explicitly
-accept pull requests. Private/proprietary repositories (including Gideon)
+accept pull requests. Private/proprietary repositories (including Mithrya)
 do **not** accept ordinary external pull requests through this template.
 
 ---

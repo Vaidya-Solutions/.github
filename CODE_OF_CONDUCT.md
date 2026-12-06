@@ -1,6 +1,6 @@
 # Code of Conduct
 
-We’re building helpful, reliable software. We expect everyone interacting in Vaidya repositories to:
+We’re building helpful, reliable software. We expect everyone interacting in Mithrya repositories to:
 
 - Be respectful and helpful; assume good intent.
 - Keep feedback technical and specific; no personal attacks or harassment.
