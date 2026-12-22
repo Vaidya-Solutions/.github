@@ -1,10 +1,19 @@
 # Support
 
-For repositories that accept public support requests, use the channel described
-in that repository's README or CONTRIBUTING file.
+## Public repositories
 
-This organization does **not** provide GitHub-based support for
-private/proprietary Gideon services.
+For help with a public repository, start with its README or CONTRIBUTING guide.
+If the repository accepts public support requests, use the channel documented
+there and keep your request focused on that repository.
+
+## Mithrya product and private services
+
+For product information and early-access inquiries, visit the
+[Mithrya website](https://mithrya.com) and its
+[early-access page](https://mithrya.com/early-access).
+
+Public GitHub issues and pull requests are not support channels for Mithrya's
+private product or services.
 
 ## Security concerns
 

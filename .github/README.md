@@ -1,6 +1,6 @@
 # Organization Defaults
 
-This directory contains Vaidya Solutions' default public community-health files.
+This directory contains Mithrya's default public community-health files.
 
 Repository-local community-health files take precedence. These defaults apply only when a repository does not provide its own equivalent file.
 

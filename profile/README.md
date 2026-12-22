@@ -1,25 +1,42 @@
-# Vaidya Solutions
+# Mithrya
 
-We build **Gideon**, a private, proprietary legal AI platform.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mithrya-wordmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mithrya-wordmark-light.svg">
+  <img src="assets/mithrya-wordmark-light.svg" alt="Mithrya" width="320" height="108">
+</picture>
 
-## Principles
+We build **Mithrya**, a legal AI platform.
 
-- **Reliability**: graceful degradation, bounded retries, and chaos-ready design.
-- **Clear boundaries**: strong interfaces between UI, agents, MCP tooling, and infrastructure.
-- **Observability**: structured logs and traces from day one.
-- **Privacy-by-default**: no secrets, credentials, or customer data in logs, commits, or public issues.
-- **Security hygiene**: secret scanning, SBOMs, least privilege, and hardened CI.
+[Visit Mithrya](https://mithrya.com) ·
+[Request early access](https://mithrya.com/early-access) ·
+[Browse public repositories](https://github.com/Vaidya-Solutions?tab=repositories)
 
-## Contributing
+## How we build
 
-Focused issues and pull requests are welcome only in public repositories that explicitly accept them.
+Our engineering priorities are to:
 
-Private and proprietary repositories — including Gideon — are not open to unsolicited external contribution. External project work occurs only through an approved, scoped engagement.
+- Design services to recover predictably from failures.
+- Give services clear responsibilities and interfaces.
+- Use logs and traces to understand software behavior.
+- Keep credentials and customer information out of logs, commits, and public issues.
 
-## Security
+## Working with our repositories
 
-Report suspected vulnerabilities privately to **jay@vaidyasolutions.com**. Do not open a public issue for sensitive reports.
+We welcome focused issues and pull requests in public repositories that explicitly
+accept contributions. Start with the repository's README and contribution guide.
+
+Mithrya's product source is private and proprietary. External work on private
+repositories requires an approved, scoped engagement.
+
+## Security reporting
+
+Report suspected vulnerabilities privately to
+[jay@vaidyasolutions.com](mailto:jay@vaidyasolutions.com).
+Keep sensitive reports out of public issues. See our
+[security policy](https://github.com/Vaidya-Solutions/.github/blob/main/SECURITY.md)
+for reporting guidance.
 
 ---
 
-© Vaidya Solutions. See individual repositories for licenses.
+© Mithrya. See individual repositories for licenses.

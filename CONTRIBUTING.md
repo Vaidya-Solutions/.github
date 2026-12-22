@@ -1,8 +1,13 @@
 # Contributing
 
-This guide applies only to Vaidya Solutions repositories that explicitly accept public contributions. Private and proprietary repositories — including Gideon — are not open to external contribution through ordinary forks or pull requests.
+We welcome focused contributions to Mithrya's public repositories that explicitly
+accept them. Start with the repository's README and local guidance for setup and
+contribution scope.
 
-External work for private repositories requires an approved, scoped engagement and must not be inferred from this document.
+This guide applies only to those public repositories. External work on private
+and proprietary Mithrya repositories requires an approved, scoped engagement.
+Ordinary external forks and pull requests are not an accepted contribution path
+for those repositories.
 
 ## Ways to contribute
 

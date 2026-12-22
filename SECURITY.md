@@ -1,6 +1,6 @@
 # Security Policy
 
-This is the default security policy for public open-source repositories under Vaidya Solutions. Private and proprietary repositories have repository-specific security guidance.
+This is the default security policy for public open-source repositories under Mithrya. Private and proprietary repositories have repository-specific security guidance.
 
 ## Reporting a Vulnerability
 
@@ -16,7 +16,7 @@ We will acknowledge receipt and work with the reporter toward a responsible reso
 
 ## Scope
 
-- Public repositories under the Vaidya Solutions organization.
+- Public repositories under the Mithrya organization.
 - Test only on your own instances with non-production data.
 - Out of scope: social engineering, physical attacks, volumetric denial-of-service, and third-party services we do not control.
 
