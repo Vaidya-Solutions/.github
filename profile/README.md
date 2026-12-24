@@ -10,7 +10,7 @@ We build **Mithrya**, a legal AI platform.
 
 [Visit Mithrya](https://mithrya.com) ·
 [Request early access](https://mithrya.com/early-access) ·
-[Browse public repositories](https://github.com/Vaidya-Solutions?tab=repositories)
+[Browse public repositories](https://github.com/Mithrya?tab=repositories)
 
 ## How we build
 
@@ -34,7 +34,7 @@ repositories requires an approved, scoped engagement.
 Report suspected vulnerabilities privately to
 [jay@vaidyasolutions.com](mailto:jay@vaidyasolutions.com).
 Keep sensitive reports out of public issues. See our
-[security policy](https://github.com/Vaidya-Solutions/.github/blob/main/SECURITY.md)
+[security policy](https://github.com/Mithrya/.github/blob/main/SECURITY.md)
 for reporting guidance.
 
 ---
